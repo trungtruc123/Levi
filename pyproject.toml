@@ -1,0 +1,28 @@
+[project]
+name = "levi-travel-agent"
+version = "0.1.0"
+description = "FastAPI + LangGraph travel planning agent"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic>=2",
+  "pydantic-settings",
+  "langgraph",
+  "langchain",
+  "langfuse",
+  "structlog",
+  "tenacity",
+  "rich",
+  "slowapi",
+  "prometheus-client",
+  "pyjwt",
+  "sqlmodel",
+  "redis",
+  "asyncpg",
+  "neo4j",
+  "mem0ai"
+]
+
+[tool.ruff]
+line-length = 120
